@@ -1,4 +1,3 @@
-
 body {
     background-color: #e8edf1;
     color: #222222;
@@ -33,6 +32,8 @@ a:focus {
     outline-offset: 3px;
 }
 
+/* Navigation */
+
 nav {
     background-color: #d5e0e9;
     padding: 15px;
@@ -55,6 +56,8 @@ nav a[aria-current="page"] {
     text-decoration: underline;
 }
 
+/* Images */
+
 img {
     display: block;
     max-width: 100%;
@@ -72,6 +75,15 @@ figcaption,
     font-size: 15px;
     text-align: center;
 }
+
+/* Top Gear */
+
+.blog-photo {
+    width: 100%;
+    max-width: 600px;
+}
+
+/* Assignment 4 */
 
 .photo-pair {
     display: flex;
@@ -105,10 +117,7 @@ figcaption,
     margin-bottom: 40px;
 }
 
-.blog-photo {
-    width: 100%;
-    max-width: 600px;
-}
+/* Assignment 5 */
 
 .poster {
     width: 100%;
@@ -116,6 +125,45 @@ figcaption,
     height: auto;
     margin: 25px auto 10px;
 }
+
+/* Ocean Wise */
+
+.ocean-page {
+    background-color: #f2faff;
+    color: #173c54;
+}
+
+.ocean-page h1,
+.ocean-page h2,
+.ocean-page a {
+    color: #006b9b;
+}
+
+.ocean-page section {
+    margin: 35px 0;
+}
+
+.ocean-page .ocean-poster {
+    width: 100%;
+    max-width: 600px;
+    border-radius: 10px;
+}
+
+.ocean-page video {
+    display: block;
+    width: 100%;
+    max-width: 750px;
+    height: auto;
+    margin: 20px auto;
+    border-radius: 10px;
+    background: #000000;
+}
+
+.ocean-page footer {
+    border-top: 1px solid #aacddd;
+}
+
+/* Footer */
 
 footer {
     text-align: center;
@@ -125,6 +173,8 @@ footer {
     padding: 15px;
     border-top: 1px solid #b8c4cc;
 }
+
+/* Mobile */
 
 @media (max-width: 600px) {
     body {
@@ -145,4 +195,5 @@ footer {
         width: 100%;
     }
 }
+
 

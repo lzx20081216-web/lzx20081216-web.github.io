@@ -21,6 +21,8 @@ a:focus {
     outline-offset: 3px;
 }
 
+/* Navigation */
+
 .site-header {
     background: #202020;
 }
@@ -47,6 +49,8 @@ a:focus {
     text-decoration: underline;
 }
 
+/* Header */
+
 .hero {
     background: #9d1921;
     color: white;
@@ -64,6 +68,8 @@ a:focus {
     max-width: 670px;
     margin: 10px auto;
 }
+
+/* Main Content */
 
 main {
     max-width: 1000px;
@@ -93,6 +99,8 @@ h3 {
     font-size: 13px;
     font-weight: bold;
 }
+
+/* Cards */
 
 .intro-grid,
 .timeline-grid,
@@ -130,30 +138,35 @@ h3 {
     font-weight: bold;
 }
 
-.badge {
-    background: #ffda61;
-    color: #202020;
-    border: 2px solid #232323;
-    border-radius: 7px 7px 24px 24px;
-    width: 115px;
-    min-height: 78px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-weight: bold;
-    letter-spacing: 2px;
-    margin: 10px 0;
+/* Ferrari Timeline Images */
+
+.timeline-figure {
+    margin: 0;
+    background: white;
+    border: 1px solid #ddd7d4;
+    border-radius: 12px;
+    overflow: hidden;
 }
 
-.badge.rectangle {
-    border-radius: 5px;
-    min-height: 60px;
+.timeline-figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.timeline-figure figcaption {
+    padding: 12px 20px 22px;
+    color: #393939;
+    font-size: 15px;
+    line-height: 1.6;
 }
 
 .caption {
-    color: #555;
+    color: #555555;
     font-size: 14px;
 }
+
+/* Judgement */
 
 .judgement {
     background: #f0e8e6;
@@ -161,10 +174,14 @@ h3 {
     border-left: 5px solid #a51a22;
 }
 
+/* Sources */
+
 .sources li {
     margin: 10px 0;
     overflow-wrap: anywhere;
 }
+
+/* Footer */
 
 footer {
     background: #202020;
@@ -173,6 +190,8 @@ footer {
     padding: 18px;
     font-size: 14px;
 }
+
+/* Mobile */
 
 @media (max-width: 700px) {
     .intro-grid,
@@ -198,22 +217,3 @@ footer {
     }
 }
 
-.timeline-figure {
-    margin: 15px 0;
-    text-align: center;
-}
-
-.timeline-figure img {
-    display: block;
-    width: 100%;
-    max-width: 230px;
-    height: 300px;
-    object-fit: contain;
-    margin: 0 auto;
-}
-
-.timeline-figure figcaption {
-    font-size: 14px;
-    color: #555555;
-    margin-top: 10px;
-}
